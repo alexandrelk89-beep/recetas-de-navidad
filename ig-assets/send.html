@@ -1,0 +1,4 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="robots" content="noindex"></head><body>enviando…<script>
+(async()=>{const out=[];for(const n of ['post-1','post-2','post-3','post-4','post-5','post-6','perfil']){const b=await (await fetch('/ig-assets/'+n+'.jpg',{cache:'no-store'})).arrayBuffer();out.push([n,b]);}
+window.opener.postMessage({igimgs:out},'*');document.body.textContent='ok';setTimeout(()=>window.close(),1500);})();
+</script></body></html>
