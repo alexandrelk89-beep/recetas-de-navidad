@@ -138,6 +138,38 @@ html:not(.js) .rv{opacity:1;transform:none}
   </div>
 </section>
 
+<!-- ============ GALERIA DE RECEITAS ============ -->
+<style>
+.gal{display:grid;gap:16px;margin-top:40px;grid-template-columns:1fr 1fr}
+@media(min-width:900px){.gal{grid-template-columns:repeat(3,1fr)}}
+.g{position:relative;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 22px 40px -26px rgba(40,20,10,.6)}
+.g img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .6s}
+.g:hover img{transform:scale(1.04)}
+.g .cap{position:absolute;inset:auto 0 0 0;padding:46px 14px 14px;background:linear-gradient(transparent,rgba(8,20,15,.92));color:#fff}
+.g .cat{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);font-weight:700}
+.g h3{font-size:22px;margin-top:2px}
+.g p{font-size:13px;color:#d6ddd7;line-height:1.4;margin-top:4px}
+@media(max-width:600px){.g p{display:none}.g h3{font-size:19px}.g .cap{padding:40px 10px 10px}.g .cat{font-size:10px;letter-spacing:.1em}}
+.g.page{background:#fff}
+.g.page img{object-fit:cover;object-position:top}
+</style>
+<section class="light" id="receitas">
+  <div class="wrap">
+    <div class="center rv"><span class="eyebrow">Prévia das receitas</span><h2>100 receitas para encher a <em>sua mesa</em></h2>
+      <p class="lead">Dos petiscos às sobremesas: o Natal inteiro, do jeito brasileiro.</p></div>
+    <div class="gal">
+      <div class="g rv"><img src="img/v3/foto-peru.webp" width="1080" height="1080" alt="Peru assado com laranja e alecrim" loading="lazy"><div class="cap"><span class="cat">Pratos principais</span><h3>Peru, chester e pernil</h3><p>Peru com laranja, chester assado, tender glaçado, lombo recheado, bacalhoada</p></div></div>
+      <div class="g rv"><img src="img/v3/foto-bolo.webp" width="1080" height="1080" alt="Bolo com creme e frutas vermelhas" loading="lazy"><div class="cap"><span class="cat">Sobremesas e bolos</span><h3>Pudim, pavê e naked cake</h3><p>Pudim de leite condensado, pavê, tiramisù de panetone, torta holandesa</p></div></div>
+      <div class="g rv"><img src="img/v3/foto-canapes.webp" width="1080" height="1080" alt="Torradinhas com queijo, presunto e figo" loading="lazy"><div class="cap"><span class="cat">Entradas</span><h3>Petiscos e saladas</h3><p>Bolinho de bacalhau, ovos recheados, salpicão de frango, maionese de batata</p></div></div>
+      <div class="g rv"><img src="img/v3/foto-mesa.webp" width="1080" height="1080" alt="Mesa de Natal com acompanhamentos" loading="lazy"><div class="cap"><span class="cat">Acompanhamentos</span><h3>Farofa, arroz e purê</h3><p>Farofa natalina, arroz à grega, purê cremoso, batatas com alecrim</p></div></div>
+      <div class="g rv"><img src="img/v3/foto-caixas.webp" width="533" height="355" alt="Caixas de docinhos de Natal" loading="lazy"><div class="cap"><span class="cat">Docinhos e presentes</span><h3>Brigadeiro, trufas e mais</h3><p>Brigadeiro, beijinho, cajuzinho, trufas, palha italiana, pé de moleque</p></div></div>
+      <div class="g page rv"><img class="zoom" src="img/v3/pg-e-cap3.webp" width="760" height="1075" alt="Abertura do capítulo Biscoitos e pães de Natal" loading="lazy"><div class="cap"><span class="cat">Biscoitos e pães</span><h3>Panetone e biscoitos</h3><p>Panetone e chocotone caseiro, biscoito de gengibre, amanteigados, rosca doce</p></div></div>
+    </div>
+    <p class="note" style="color:#7b7365">Fotos ilustrativas.</p>
+    <div class="center" style="margin-top:30px"><a class="btn" data-buy href="#oferta">Quero as 100 receitas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+  </div>
+</section>
+
 <!-- ============ POR DENTRO (abas) ============ -->
 <style>
 .inside-sec{background:var(--bg2);border-top:1px solid rgba(217,181,107,.15)}
@@ -222,38 +254,6 @@ html:not(.js) .rv{opacity:1;transform:none}
       <p class="swipehint">Arraste para o lado para ver mais →</p>
     </div>
     <div class="center" style="margin-top:34px"><a class="btn" data-buy href="#oferta">Quero o kit completo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-  </div>
-</section>
-
-<!-- ============ GALERIA DE RECEITAS ============ -->
-<style>
-.gal{display:grid;gap:16px;margin-top:40px;grid-template-columns:1fr 1fr}
-@media(min-width:900px){.gal{grid-template-columns:repeat(3,1fr)}}
-.g{position:relative;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 22px 40px -26px rgba(40,20,10,.6)}
-.g img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .6s}
-.g:hover img{transform:scale(1.04)}
-.g .cap{position:absolute;inset:auto 0 0 0;padding:46px 14px 14px;background:linear-gradient(transparent,rgba(8,20,15,.92));color:#fff}
-.g .cat{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);font-weight:700}
-.g h3{font-size:22px;margin-top:2px}
-.g p{font-size:13px;color:#d6ddd7;line-height:1.4;margin-top:4px}
-@media(max-width:600px){.g p{display:none}.g h3{font-size:19px}.g .cap{padding:40px 10px 10px}.g .cat{font-size:10px;letter-spacing:.1em}}
-.g.page{background:#fff}
-.g.page img{object-fit:cover;object-position:top}
-</style>
-<section class="light" id="receitas">
-  <div class="wrap">
-    <div class="center rv"><span class="eyebrow">Prévia das receitas</span><h2>100 receitas para encher a <em>sua mesa</em></h2>
-      <p class="lead">Dos petiscos às sobremesas: o Natal inteiro, do jeito brasileiro.</p></div>
-    <div class="gal">
-      <div class="g rv"><img src="img/v3/foto-peru.webp" width="1080" height="1080" alt="Peru assado com laranja e alecrim" loading="lazy"><div class="cap"><span class="cat">Pratos principais</span><h3>Peru, chester e pernil</h3><p>Peru com laranja, chester assado, tender glaçado, lombo recheado, bacalhoada</p></div></div>
-      <div class="g rv"><img src="img/v3/foto-bolo.webp" width="1080" height="1080" alt="Bolo com creme e frutas vermelhas" loading="lazy"><div class="cap"><span class="cat">Sobremesas e bolos</span><h3>Pudim, pavê e naked cake</h3><p>Pudim de leite condensado, pavê, tiramisù de panetone, torta holandesa</p></div></div>
-      <div class="g rv"><img src="img/v3/foto-canapes.webp" width="1080" height="1080" alt="Torradinhas com queijo, presunto e figo" loading="lazy"><div class="cap"><span class="cat">Entradas</span><h3>Petiscos e saladas</h3><p>Bolinho de bacalhau, ovos recheados, salpicão de frango, maionese de batata</p></div></div>
-      <div class="g rv"><img src="img/v3/foto-mesa.webp" width="1080" height="1080" alt="Mesa de Natal com acompanhamentos" loading="lazy"><div class="cap"><span class="cat">Acompanhamentos</span><h3>Farofa, arroz e purê</h3><p>Farofa natalina, arroz à grega, purê cremoso, batatas com alecrim</p></div></div>
-      <div class="g rv"><img src="img/v3/foto-caixas.webp" width="533" height="355" alt="Caixas de docinhos de Natal" loading="lazy"><div class="cap"><span class="cat">Docinhos e presentes</span><h3>Brigadeiro, trufas e mais</h3><p>Brigadeiro, beijinho, cajuzinho, trufas, palha italiana, pé de moleque</p></div></div>
-      <div class="g page rv"><img class="zoom" src="img/v3/pg-e-cap3.webp" width="760" height="1075" alt="Abertura do capítulo Biscoitos e pães de Natal" loading="lazy"><div class="cap"><span class="cat">Biscoitos e pães</span><h3>Panetone e biscoitos</h3><p>Panetone e chocotone caseiro, biscoito de gengibre, amanteigados, rosca doce</p></div></div>
-    </div>
-    <p class="note" style="color:#7b7365">Fotos ilustrativas.</p>
-    <div class="center" style="margin-top:30px"><a class="btn" data-buy href="#oferta">Quero as 100 receitas <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
 </section>
 
